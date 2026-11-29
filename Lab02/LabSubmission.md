@@ -67,8 +67,8 @@ Session Manager can centrally record session activity, commands, and output when
 
 References
 
-Amazon Web Services. (n.d.). What is AWS Secrets Manager? Retrieved from https://docs.aws.amazon.com/secretsmanager/latest/userguide/intro.html
+Amazon Web Services. (n.d.a). What is AWS Secrets Manager? Retrieved from https://docs.aws.amazon.com/secretsmanager/latest/userguide/intro.html
 
-Amazon Web Services. (n.d.). Using PKCE in authorization code grants. Retrieved from https://docs.aws.amazon.com/cognito/latest/developerguide/using-pkce-in-authorization-code.html
+Amazon Web Services. (n.d.b). Using PKCE in authorization code grants. Retrieved from https://docs.aws.amazon.com/cognito/latest/developerguide/using-pkce-in-authorization-code.html
 
-Amazon Web Services. (n.d.). Configure the Instance Metadata Service options. Retrieved from https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/configuring-instance-metadata-options.html
+Amazon Web Services. (n.d.c). Configure the Instance Metadata Service options. Retrieved from https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/configuring-instance-metadata-options.html
