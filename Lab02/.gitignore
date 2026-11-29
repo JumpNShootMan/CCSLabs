@@ -1,0 +1,23 @@
+# Terraform: state and plans can contain secrets (passwords, private keys). NEVER commit them.
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+tfplan
+crash.log
+terraform/.build/
+*.tfvars
+*.tfvars.json
+terraform/backend.hcl
+# Local runbook may contain account-specific setup details.
+RUNNING.md
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# Credentials of any kind
+.env
+.env.*
+*.pem
+*.key
