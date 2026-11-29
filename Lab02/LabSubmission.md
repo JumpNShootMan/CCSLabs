@@ -41,7 +41,7 @@ Q7
 A JWT contains a header, payload, and signature. None of these sections are encrypted in this lab. The header and payload are readable after decoding, while the signature is used to verify integrity.
 “verify_jwt” validates the RS256 signature, restricts the allowed algorithm to RS256, requires the exp, iat, iss, and sub claims, verifies the Cognito issuer, requires “token_use” to be “access”, validates the “client_id”, and checks membership in the admins group.
 Issuer validation prevents accepting a correctly signed token from another user pool. The “token_use” check prevents an ID token from being used where an access token is required.
- 
+
 Q8
 
 JWT revocation is difficult because services validate tokens locally and do not contact Cognito for every request. A removed administrator may still have a valid token until it expires. The 30-minute token lifetime in the lab reduces this exposure window by limiting how long a revoked token remains usable.
